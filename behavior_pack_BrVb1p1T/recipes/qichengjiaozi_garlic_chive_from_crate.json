@@ -1,0 +1,29 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "qichengjiaozi:garlic_chive_from_crate"
+        },
+        "ingredients": [
+            {
+                "count": 1,
+                "data": 0,
+                "item": "qichengjiaozi:garlic_chive_crate"
+            }
+        ],
+        "result": {
+            "count": 9,
+            "data": 0,
+            "item": "qichengjiaozi:garlic_chive"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "unlock": [
+            {
+                "data": 0,
+                "item": "qichengjiaozi:garlic_chive_crate"
+            }
+        ]
+    }
+}

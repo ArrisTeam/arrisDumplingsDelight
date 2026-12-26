@@ -1,0 +1,14 @@
+studio.json
+*.mcscfg
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+*.log
+*.bak
+*.zip
+Thumbs.db
+.DS_Store
+/.refs/
+/dist/
+/behavior_pack_BrVb1p1T/functions/fdqa/

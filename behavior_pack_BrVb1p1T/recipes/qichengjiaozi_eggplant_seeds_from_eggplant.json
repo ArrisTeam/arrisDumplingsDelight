@@ -1,0 +1,29 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "qichengjiaozi:eggplant_seeds_from_eggplant"
+        },
+        "ingredients": [
+            {
+                "count": 1,
+                "data": 0,
+                "item": "qichengjiaozi:eggplant"
+            }
+        ],
+        "result": {
+            "count": 1,
+            "data": 0,
+            "item": "qichengjiaozi:eggplant_seeds"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "unlock": [
+            {
+                "data": 0,
+                "item": "qichengjiaozi:eggplant"
+            }
+        ]
+    }
+}

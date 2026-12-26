@@ -1,0 +1,13 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:icon": "qichengjiaozi:fennel"
+        },
+        "description": {
+            "category": "qichengjiaozi",
+            "identifier": "qichengjiaozi:fennel",
+            "register_to_create_menu": true
+        }
+    }
+}

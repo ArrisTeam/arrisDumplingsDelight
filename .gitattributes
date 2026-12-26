@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+/behavior_pack_BrVb1p1T/** -text
+/resource_pack_mo95A1Z9/** -text
+/tests/fdqa/** -text

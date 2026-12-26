@@ -1,0 +1,27 @@
+{
+  "name": "arrisDumplingsDelight",
+  "packs": [
+    "behavior_pack_BrVb1p1T",
+    "resource_pack_mo95A1Z9"
+  ],
+  "versionFile": "qichengjiaoziDumplingsScripts/modCommon/constants.py",
+  "vanillaTextures": [],
+  "testFunctions": [
+    "farm",
+    "food",
+    "menu1",
+    "menu2",
+    "menu3",
+    "plate",
+    "pot"
+  ],
+  "tests": [
+    [
+      "tests/test_compat.py"
+    ],
+    [
+      "tests/test_compat.py",
+      "--tags"
+    ]
+  ]
+}

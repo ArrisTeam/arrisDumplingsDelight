@@ -1,0 +1,29 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "饺子乐事资源包",
+        "min_engine_version": [
+            1,
+            21,
+            0
+        ],
+        "name": "饺子乐事",
+        "uuid": "f890d795-453f-4a62-ab2f-bff8aff7ce3f",
+        "version": [
+            0,
+            1,
+            1
+        ]
+    },
+    "modules": [
+        {
+            "type": "resources",
+            "uuid": "dbf64bcf-b736-4140-ab85-d62f848c5f2e",
+            "version": [
+                0,
+                1,
+                1
+            ]
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+[
+  {"item": "qichengjiaozi:pork_cabbage_boiled_dumpling", "slots": [["arris:wheat_dough"], ["minecraft:porkchop", "arris:bacon"], ["arris:cabbage", "arris:cabbage_leaf", "qichengjiaozi:chinese_cabbage", "qichengjiaozi:chinese_cabbage_leaf"], ["qichengjiaozi:greenonion"]], "title": "白菜猪肉水饺"},
+  {"item": "qichengjiaozi:pork_kelp_boiled_dumpling", "slots": [["arris:wheat_dough"], ["minecraft:porkchop", "arris:bacon"], ["minecraft:kelp"], ["qichengjiaozi:greenonion"]], "title": "猪肉海带水饺"},
+  {"item": "qichengjiaozi:pork_potato_boiled_dumpling", "slots": [["arris:wheat_dough"], ["minecraft:brown_mushroom"], ["minecraft:porkchop", "arris:bacon"], ["arris:onion"], ["minecraft:potato"]], "title": "猪肉土豆水饺"},
+  {"item": "qichengjiaozi:pork_fennel_boiled_dumpling", "slots": [["arris:wheat_dough"], ["minecraft:porkchop", "arris:bacon"], ["qichengjiaozi:fennel"], ["qichengjiaozi:greenonion"]], "title": "猪肉茴香水饺"},
+  {"item": "qichengjiaozi:tomato_egg_boiled_dumpling", "slots": [["arris:wheat_dough"], ["arris:tomato"], ["minecraft:egg"], ["qichengjiaozi:greenonion"]], "title": "番茄鸡蛋水饺"},
+  {"item": "qichengjiaozi:beef_tomato_boiled_dumpling", "slots": [["arris:wheat_dough"], ["qichengjiaozi:greenonion"], ["minecraft:beef", "arris:minced_beef"], ["arris:tomato"]], "title": "番茄牛肉水饺"},
+  {"item": "qichengjiaozi:mutton_boiled_dumpling", "slots": [["arris:wheat_dough"], ["minecraft:mutton", "arris:mutton_chops"], ["arris:onion"]], "title": "羊肉水饺"},
+  {"item": "qichengjiaozi:chicken_mushroom_boiled_dumpling", "slots": [["arris:wheat_dough"], ["minecraft:chicken", "arris:chicken_cuts"], ["minecraft:brown_mushroom"], ["qichengjiaozi:greenonion"]], "title": "香菇鸡肉水饺"},
+  {"item": "qichengjiaozi:cod_boiled_dumpling", "slots": [["arris:wheat_dough"], ["minecraft:cod", "arris:cod_slice"], ["minecraft:egg"], ["qichengjiaozi:greenonion"]], "title": "鳕鱼水饺"},
+  {"item": "qichengjiaozi:salmon_boiled_dumpling", "slots": [["arris:wheat_dough"], ["minecraft:salmon", "arris:salmon_slice"], ["minecraft:carrot"]], "title": "鲑鱼水饺"},
+  {"item": "qichengjiaozi:eggplant_egg_boiled_dumpling", "slots": [["arris:wheat_dough"], ["minecraft:egg"], ["qichengjiaozi:eggplant"], ["qichengjiaozi:greenonion"]], "title": "茄子鸡蛋水饺"},
+  {"item": "qichengjiaozi:mushroom_boiled_dumpling", "slots": [["arris:wheat_dough"], ["minecraft:brown_mushroom"], ["minecraft:red_mushroom"], ["qichengjiaozi:greenonion"]], "title": "蘑菇水饺"},
+  {"item": "qichengjiaozi:fungus_boiled_dumpling", "slots": [["arris:wheat_dough"], ["minecraft:crimson_fungus"], ["minecraft:warped_fungus"]], "title": "下界菌水饺"},
+  {"item": "qichengjiaozi:calamari_boiled_dumpling", "slots": [["arris:wheat_dough"], ["qichengjiaozi:calamari"], ["minecraft:brown_mushroom"], ["qichengjiaozi:greenonion"]], "title": "鱿鱼水饺"},
+  {"item": "qichengjiaozi:garlic_chive_egg_boiled_dumpling", "slots": [["arris:wheat_dough"], ["qichengjiaozi:garlic_chive"], ["minecraft:egg"]], "title": "韭菜鸡蛋水饺"},
+  {"item": "qichengjiaozi:dandelion_leaf_boiled_dumpling", "slots": [["arris:wheat_dough"], ["minecraft:dandelion"], ["minecraft:egg"], ["minecraft:brown_mushroom"]], "title": "蒲公英水饺"},
+  {"item": "qichengjiaozi:pufferfish_boiled_dumpling", "slots": [["arris:wheat_dough"], ["minecraft:pufferfish"], ["qichengjiaozi:greenonion"]], "title": "河豚水饺"},
+  {"item": "qichengjiaozi:rabbit_meat_boiled_dumpling", "slots": [["arris:wheat_dough"], ["minecraft:rabbit"], ["minecraft:rabbit_foot"], ["qichengjiaozi:greenonion"]], "title": "兔肉水饺"},
+  {"item": "qichengjiaozi:pork_cabbage_wonton", "slots": [["arris:wheat_dough"], ["minecraft:porkchop", "arris:bacon"], ["arris:cabbage", "arris:cabbage_leaf", "qichengjiaozi:chinese_cabbage", "qichengjiaozi:chinese_cabbage_leaf"], ["qichengjiaozi:greenonion"], ["minecraft:dried_kelp"]], "title": "白菜猪肉馄饨"},
+  {"item": "qichengjiaozi:pork_carrot_wonton", "slots": [["arris:wheat_dough"], ["minecraft:porkchop", "arris:bacon"], ["minecraft:egg"], ["minecraft:carrot"], ["minecraft:dried_kelp"]], "title": "胡萝卜猪肉馄饨"},
+  {"item": "qichengjiaozi:pork_mushroom_wonton", "slots": [["arris:wheat_dough"], ["minecraft:porkchop", "arris:bacon"], ["minecraft:brown_mushroom"], ["qichengjiaozi:greenonion"], ["minecraft:dried_kelp"]], "title": "香菇猪肉馄饨"}
+]

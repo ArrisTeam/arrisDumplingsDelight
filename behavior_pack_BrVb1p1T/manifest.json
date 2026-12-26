@@ -1,0 +1,39 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "饺子乐事行为包",
+        "min_engine_version": [
+            1,
+            21,
+            0
+        ],
+        "name": "饺子乐事",
+        "uuid": "af395247-a358-419e-bafd-db218f3c2f77",
+        "version": [
+            0,
+            1,
+            1
+        ]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "f6d6ff09-68a7-488c-9f13-f37d44b37c67",
+            "version": [
+                0,
+                1,
+                1
+            ]
+        }
+    ],
+    "dependencies": [
+        {
+            "uuid": "f890d795-453f-4a62-ab2f-bff8aff7ce3f",
+            "version": [
+                0,
+                1,
+                1
+            ]
+        }
+    ]
+}

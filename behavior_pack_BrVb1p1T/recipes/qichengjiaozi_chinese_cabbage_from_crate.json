@@ -1,0 +1,29 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "qichengjiaozi:chinese_cabbage_from_crate"
+        },
+        "ingredients": [
+            {
+                "count": 1,
+                "data": 0,
+                "item": "qichengjiaozi:chinese_cabbage_crate"
+            }
+        ],
+        "result": {
+            "count": 9,
+            "data": 0,
+            "item": "qichengjiaozi:chinese_cabbage"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "unlock": [
+            {
+                "data": 0,
+                "item": "qichengjiaozi:chinese_cabbage_crate"
+            }
+        ]
+    }
+}

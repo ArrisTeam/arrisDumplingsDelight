@@ -1,0 +1,17 @@
+name: 生成发版草稿
+on:
+  push:
+    tags: ['v*.*.*']
+permissions:
+  contents: write
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tools/release.py --tag "$GITHUB_REF_NAME"
+      - run: gh release create "$GITHUB_REF_NAME" dist/*.zip --verify-tag --draft --title "$GITHUB_REF_NAME"
+        env:
+          GH_TOKEN: ${{ github.token }}

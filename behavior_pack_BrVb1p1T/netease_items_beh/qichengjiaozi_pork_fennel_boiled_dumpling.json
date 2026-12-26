@@ -1,0 +1,23 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:tags": {
+                "tags": [
+                    "qichengjiaozi:medley_mid"
+                ]
+            },
+            "minecraft:food": {
+                "nutrition": 6,
+                "saturation_modifier": "good"
+            },
+            "minecraft:max_stack_size": 64,
+            "minecraft:use_duration": 30.0
+        },
+        "description": {
+            "category": "qichengjiaozi",
+            "identifier": "qichengjiaozi:pork_fennel_boiled_dumpling",
+            "register_to_create_menu": true
+        }
+    }
+}

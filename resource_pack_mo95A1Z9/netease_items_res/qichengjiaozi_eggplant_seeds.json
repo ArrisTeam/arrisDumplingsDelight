@@ -1,0 +1,13 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:icon": "qichengjiaozi:eggplant_seeds"
+        },
+        "description": {
+            "category": "qichengjiaozi",
+            "identifier": "qichengjiaozi:eggplant_seeds",
+            "register_to_create_menu": true
+        }
+    }
+}

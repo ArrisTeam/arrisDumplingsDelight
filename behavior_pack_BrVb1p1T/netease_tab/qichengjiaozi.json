@@ -1,0 +1,10 @@
+{
+    "category": [
+        {
+            "icon": "textures/items/pork_cabbage_boiled_dumpling",
+            "labelText": "itemCategory.name.qichengjiaozi",
+            "name": "qichengjiaozi",
+            "sort_by_identifier": false
+        }
+    ]
+}

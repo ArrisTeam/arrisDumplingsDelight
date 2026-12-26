@@ -1,0 +1,13 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:icon": "qichengjiaozi:chinese_cabbage"
+        },
+        "description": {
+            "category": "qichengjiaozi",
+            "identifier": "qichengjiaozi:chinese_cabbage",
+            "register_to_create_menu": true
+        }
+    }
+}

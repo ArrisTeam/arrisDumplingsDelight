@@ -1,0 +1,236 @@
+{
+    "format_version": "1.13.0",
+    "netease:block_geometry": {
+        "bones": [
+            {
+                "cubes": [
+                    {
+                        "origin": [
+                            -15,
+                            0,
+                            1
+                        ],
+                        "pivot": [
+                            -8,
+                            0,
+                            8
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "size": [
+                            14,
+                            2,
+                            14
+                        ],
+                        "uv": {
+                            "down": {
+                                "texture": 4,
+                                "uv": [
+                                    1,
+                                    1
+                                ],
+                                "uv_size": [
+                                    14,
+                                    14
+                                ]
+                            },
+                            "east": {
+                                "texture": 3,
+                                "uv": [
+                                    1,
+                                    14
+                                ],
+                                "uv_size": [
+                                    14,
+                                    2
+                                ]
+                            },
+                            "north": {
+                                "texture": 3,
+                                "uv": [
+                                    1,
+                                    14
+                                ],
+                                "uv_size": [
+                                    14,
+                                    2
+                                ]
+                            },
+                            "south": {
+                                "texture": 3,
+                                "uv": [
+                                    1,
+                                    14
+                                ],
+                                "uv_size": [
+                                    14,
+                                    2
+                                ]
+                            },
+                            "up": {
+                                "texture": 3,
+                                "uv": [
+                                    15,
+                                    16
+                                ],
+                                "uv_size": [
+                                    -14,
+                                    -16
+                                ]
+                            },
+                            "west": {
+                                "texture": 3,
+                                "uv": [
+                                    1,
+                                    14
+                                ],
+                                "uv_size": [
+                                    14,
+                                    2
+                                ]
+                            }
+                        }
+                    },
+                    {
+                        "origin": [
+                            -5.800000000000001,
+                            2,
+                            8.2
+                        ],
+                        "pivot": [
+                            -8,
+                            0,
+                            8
+                        ],
+                        "rotation": [
+                            0,
+                            0,
+                            0
+                        ],
+                        "size": [
+                            3.5,
+                            0.5,
+                            3.5
+                        ],
+                        "uv": {
+                            "down": {
+                                "texture": 1,
+                                "uv": [
+                                    7,
+                                    8
+                                ],
+                                "uv_size": [
+                                    -7,
+                                    7
+                                ]
+                            },
+                            "east": {
+                                "texture": 1,
+                                "uv": [
+                                    8,
+                                    2
+                                ],
+                                "uv_size": [
+                                    7,
+                                    1
+                                ]
+                            },
+                            "north": {
+                                "texture": 1,
+                                "uv": [
+                                    8,
+                                    0
+                                ],
+                                "uv_size": [
+                                    7,
+                                    1
+                                ]
+                            },
+                            "south": {
+                                "texture": 1,
+                                "uv": [
+                                    8,
+                                    4
+                                ],
+                                "uv_size": [
+                                    7,
+                                    1
+                                ]
+                            },
+                            "up": {
+                                "texture": 1,
+                                "uv": [
+                                    0,
+                                    0
+                                ],
+                                "uv_size": [
+                                    7,
+                                    7
+                                ]
+                            },
+                            "west": {
+                                "texture": 1,
+                                "uv": [
+                                    8,
+                                    6
+                                ],
+                                "uv_size": [
+                                    7,
+                                    1
+                                ]
+                            }
+                        }
+                    }
+                ],
+                "name": "medley",
+                "pivot": [
+                    -8,
+                    0,
+                    8
+                ],
+                "rotation": [
+                    0,
+                    0,
+                    0
+                ]
+            }
+        ],
+        "description": {
+            "identifier": "qichengjiaozi:dumpling_medley_stage0",
+            "item_texture": "qichengjiaozi:medley_icon",
+            "textures": [
+                "qichengjiaozi:medley_dumpling",
+                "qichengjiaozi:medley_plate",
+                "qichengjiaozi:medley_plate_vinegar",
+                "qichengjiaozi:medley_tray",
+                "qichengjiaozi:medley_tray_bottom"
+            ],
+            "textures_descriptions": [
+                {
+                    "length": 32,
+                    "width": 32
+                },
+                {
+                    "length": 16,
+                    "width": 16
+                },
+                {
+                    "length": 16,
+                    "width": 16
+                },
+                {
+                    "length": 16,
+                    "width": 16
+                },
+                {
+                    "length": 16,
+                    "width": 16
+                }
+            ],
+            "use_ao": true
+        }
+    }
+}

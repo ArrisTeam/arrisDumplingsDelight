@@ -1,0 +1,9 @@
+{
+    "type": "item",
+    "identifier": "common:seed",
+    "items": [
+        "qichengjiaozi:eggplant_seeds",
+        "qichengjiaozi:garlic_chive_seeds",
+        "qichengjiaozi:fennel_seeds"
+    ]
+}

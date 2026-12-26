@@ -1,0 +1,64 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:block": {
+        "components": {
+            "minecraft:block_light_absorption": {
+                "value": 0
+            },
+            "minecraft:destroy_time": {
+                "value": 0.8
+            },
+            "minecraft:explosion_resistance": {
+                "value": 0.8
+            },
+            "minecraft:loot": {
+                "table": "loot_tables/medley_bowl.json"
+            },
+            "netease:aabb": {
+                "clip": {
+                    "max": [
+                        0.9375,
+                        0.1875,
+                        0.9375
+                    ],
+                    "min": [
+                        0.0625,
+                        0,
+                        0.0625
+                    ]
+                },
+                "collision": {
+                    "max": [
+                        0.9375,
+                        0.1875,
+                        0.9375
+                    ],
+                    "min": [
+                        0.0625,
+                        0,
+                        0.0625
+                    ]
+                }
+            },
+            "netease:face_directional": {
+                "type": "direction"
+            },
+            "netease:neighborchanged_sendto_script": {
+                "value": true
+            },
+            "netease:redstone_property": {
+                "value": "break_on_push"
+            },
+            "netease:render_layer": {
+                "value": "alpha"
+            },
+            "netease:solid": {
+                "value": false
+            }
+        },
+        "description": {
+            "identifier": "qichengjiaozi:dumpling_medley_stage5",
+            "register_to_creative_menu": false
+        }
+    }
+}

@@ -1,0 +1,49 @@
+{
+    "format_version": "1.19.40",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "qichengjiaozi:medley_0"
+        },
+        "ingredients": [
+            {
+                "tag": "qichengjiaozi:medley_high"
+            },
+            {
+                "tag": "qichengjiaozi:medley_high"
+            },
+            {
+                "tag": "qichengjiaozi:medley_mid"
+            },
+            {
+                "tag": "qichengjiaozi:medley_mid"
+            },
+            {
+                "tag": "qichengjiaozi:medley_mid"
+            },
+            {
+                "tag": "qichengjiaozi:medley_low"
+            },
+            {
+                "tag": "qichengjiaozi:medley_low"
+            },
+            {
+                "item": "qichengjiaozi:vinegar"
+            },
+            {
+                "item": "minecraft:bowl"
+            }
+        ],
+        "result": {
+            "count": 1,
+            "item": "qichengjiaozi:dumpling_medley"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "unlock": [
+            {
+                "item": "qichengjiaozi:vinegar"
+            }
+        ]
+    }
+}

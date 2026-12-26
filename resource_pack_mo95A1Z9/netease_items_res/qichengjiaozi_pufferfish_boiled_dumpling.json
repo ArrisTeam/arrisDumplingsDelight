@@ -1,0 +1,13 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:icon": "qichengjiaozi:pufferfish_boiled_dumpling"
+        },
+        "description": {
+            "category": "qichengjiaozi",
+            "identifier": "qichengjiaozi:pufferfish_boiled_dumpling",
+            "register_to_create_menu": true
+        }
+    }
+}

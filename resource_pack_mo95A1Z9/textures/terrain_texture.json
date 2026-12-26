@@ -1,0 +1,150 @@
+{
+    "resource_pack_name": "qichengjiaozi",
+    "texture_data": {
+        "qichengjiaozi:crate_bottom": {
+            "textures": "textures/blocks/qichengjiaozi_crate_bottom"
+        },
+        "qichengjiaozi:chinese_cabbage_crate_side": {
+            "textures": "textures/blocks/chinese_cabbage_crate_side"
+        },
+        "qichengjiaozi:chinese_cabbage_crate_top": {
+            "textures": "textures/blocks/chinese_cabbage_crate_top"
+        },
+        "qichengjiaozi:eggplant_crate_side": {
+            "textures": "textures/blocks/eggplant_crate_side"
+        },
+        "qichengjiaozi:eggplant_crate_top": {
+            "textures": "textures/blocks/eggplant_crate_top"
+        },
+        "qichengjiaozi:fennel_crate_side": {
+            "textures": "textures/blocks/fennel_crate_side"
+        },
+        "qichengjiaozi:fennel_crate_top": {
+            "textures": "textures/blocks/fennel_crate_top"
+        },
+        "qichengjiaozi:garlic_chive_crate_side": {
+            "textures": "textures/blocks/garlic_chive_crate_side"
+        },
+        "qichengjiaozi:garlic_chive_crate_top": {
+            "textures": "textures/blocks/garlic_chive_crate_top"
+        },
+        "qichengjiaozi:garlic_crate_side": {
+            "textures": "textures/blocks/garlic_crate_side"
+        },
+        "qichengjiaozi:garlic_crate_top": {
+            "textures": "textures/blocks/garlic_crate_top"
+        },
+        "qichengjiaozi:greenonion_crate_side": {
+            "textures": "textures/blocks/greenonion_crate_side"
+        },
+        "qichengjiaozi:greenonion_crate_top": {
+            "textures": "textures/blocks/greenonion_crate_top"
+        },
+        "qichengjiaozi:chinese_cabbages_stage0": {
+            "textures": "textures/blocks/chinese_cabbages_stage0"
+        },
+        "qichengjiaozi:chinese_cabbages_stage1": {
+            "textures": "textures/blocks/chinese_cabbages_stage1"
+        },
+        "qichengjiaozi:chinese_cabbages_stage2": {
+            "textures": "textures/blocks/chinese_cabbages_stage2"
+        },
+        "qichengjiaozi:chinese_cabbages_stage3": {
+            "textures": "textures/blocks/chinese_cabbages_stage3"
+        },
+        "qichengjiaozi:chinese_cabbages_stage4": {
+            "textures": "textures/blocks/chinese_cabbages_stage4"
+        },
+        "qichengjiaozi:chinese_cabbages_stage5": {
+            "textures": "textures/blocks/chinese_cabbages_stage5"
+        },
+        "qichengjiaozi:chinese_cabbages_stage6": {
+            "textures": "textures/blocks/chinese_cabbages_stage6"
+        },
+        "qichengjiaozi:chinese_cabbages_stage7": {
+            "textures": "textures/blocks/chinese_cabbages_stage7"
+        },
+        "qichengjiaozi:eggplant_stage0": {
+            "textures": "textures/blocks/eggplant_stage0"
+        },
+        "qichengjiaozi:eggplant_stage1": {
+            "textures": "textures/blocks/eggplant_stage1"
+        },
+        "qichengjiaozi:eggplant_stage2": {
+            "textures": "textures/blocks/eggplant_stage2"
+        },
+        "qichengjiaozi:eggplant_stage3": {
+            "textures": "textures/blocks/eggplant_stage3"
+        },
+        "qichengjiaozi:eggplant_stage4": {
+            "textures": "textures/blocks/eggplant_stage4"
+        },
+        "qichengjiaozi:fennel_stage0": {
+            "textures": "textures/blocks/fennel_stage0"
+        },
+        "qichengjiaozi:fennel_stage1": {
+            "textures": "textures/blocks/fennel_stage1"
+        },
+        "qichengjiaozi:fennel_stage2": {
+            "textures": "textures/blocks/fennel_stage2"
+        },
+        "qichengjiaozi:fennel_stage3": {
+            "textures": "textures/blocks/fennel_stage3"
+        },
+        "qichengjiaozi:garlic_chive_stage0": {
+            "textures": "textures/blocks/garlic_chive_stage0"
+        },
+        "qichengjiaozi:garlic_chive_stage1": {
+            "textures": "textures/blocks/garlic_chive_stage1"
+        },
+        "qichengjiaozi:garlic_chive_stage2": {
+            "textures": "textures/blocks/garlic_chive_stage2"
+        },
+        "qichengjiaozi:garlic_chive_stage3": {
+            "textures": "textures/blocks/garlic_chive_stage3"
+        },
+        "qichengjiaozi:garlic_stage0": {
+            "textures": "textures/blocks/garlic_stage0"
+        },
+        "qichengjiaozi:garlic_stage1": {
+            "textures": "textures/blocks/garlic_stage1"
+        },
+        "qichengjiaozi:garlic_stage2": {
+            "textures": "textures/blocks/garlic_stage2"
+        },
+        "qichengjiaozi:garlic_stage3": {
+            "textures": "textures/blocks/garlic_stage3"
+        },
+        "qichengjiaozi:greenonion_stage0": {
+            "textures": "textures/blocks/greenonion_stage0"
+        },
+        "qichengjiaozi:greenonion_stage1": {
+            "textures": "textures/blocks/greenonion_stage1"
+        },
+        "qichengjiaozi:greenonion_stage2": {
+            "textures": "textures/blocks/greenonion_stage2"
+        },
+        "qichengjiaozi:greenonion_stage3": {
+            "textures": "textures/blocks/greenonion_stage3"
+        },
+        "qichengjiaozi:medley_dumpling": {
+            "textures": "textures/blocks/medley_dumpling"
+        },
+        "qichengjiaozi:medley_plate": {
+            "textures": "textures/blocks/medley_plate"
+        },
+        "qichengjiaozi:medley_plate_vinegar": {
+            "textures": "textures/blocks/medley_plate_vinegar"
+        },
+        "qichengjiaozi:medley_tray": {
+            "textures": "textures/blocks/medley_tray"
+        },
+        "qichengjiaozi:medley_tray_bottom": {
+            "textures": "textures/blocks/medley_tray_bottom"
+        },
+        "qichengjiaozi:medley_icon": {
+            "textures": "textures/items/dumpling_medley"
+        }
+    },
+    "texture_name": "atlas.terrain"
+}

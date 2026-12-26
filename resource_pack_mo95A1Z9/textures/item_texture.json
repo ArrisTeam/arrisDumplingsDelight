@@ -1,0 +1,114 @@
+{
+    "resource_pack_name": "qichengjiaozi",
+    "texture_data": {
+        "qichengjiaozi:chinese_cabbage": {
+            "textures": "textures/items/chinese_cabbage"
+        },
+        "qichengjiaozi:chinese_cabbage_seeds": {
+            "textures": "textures/items/chinese_cabbage_seeds"
+        },
+        "qichengjiaozi:eggplant": {
+            "textures": "textures/items/eggplant"
+        },
+        "qichengjiaozi:eggplant_seeds": {
+            "textures": "textures/items/eggplant_seeds"
+        },
+        "qichengjiaozi:fennel": {
+            "textures": "textures/items/fennel"
+        },
+        "qichengjiaozi:fennel_seeds": {
+            "textures": "textures/items/fennel_seeds"
+        },
+        "qichengjiaozi:garlic_chive": {
+            "textures": "textures/items/garlic_chive"
+        },
+        "qichengjiaozi:garlic_chive_seeds": {
+            "textures": "textures/items/garlic_chive_seeds"
+        },
+        "qichengjiaozi:garlic": {
+            "textures": "textures/items/garlic"
+        },
+        "qichengjiaozi:greenonion": {
+            "textures": "textures/items/greenonion"
+        },
+        "qichengjiaozi:calamari": {
+            "textures": "textures/items/calamari"
+        },
+        "qichengjiaozi:chinese_cabbage_leaf": {
+            "textures": "textures/items/chinese_cabbage_leaf"
+        },
+        "qichengjiaozi:garlic_clove": {
+            "textures": "textures/items/garlic_clove"
+        },
+        "qichengjiaozi:vinegar": {
+            "textures": "textures/items/vinegar"
+        },
+        "qichengjiaozi:pork_cabbage_boiled_dumpling": {
+            "textures": "textures/items/pork_cabbage_boiled_dumpling"
+        },
+        "qichengjiaozi:pork_kelp_boiled_dumpling": {
+            "textures": "textures/items/pork_kelp_boiled_dumpling"
+        },
+        "qichengjiaozi:pork_potato_boiled_dumpling": {
+            "textures": "textures/items/pork_potato_boiled_dumpling"
+        },
+        "qichengjiaozi:pork_fennel_boiled_dumpling": {
+            "textures": "textures/items/pork_fennel_boiled_dumpling"
+        },
+        "qichengjiaozi:tomato_egg_boiled_dumpling": {
+            "textures": "textures/items/tomato_egg_boiled_dumpling"
+        },
+        "qichengjiaozi:beef_tomato_boiled_dumpling": {
+            "textures": "textures/items/beef_tomato_boiled_dumpling"
+        },
+        "qichengjiaozi:mutton_boiled_dumpling": {
+            "textures": "textures/items/mutton_boiled_dumpling"
+        },
+        "qichengjiaozi:chicken_mushroom_boiled_dumpling": {
+            "textures": "textures/items/chicken_mushroom_boiled_dumpling"
+        },
+        "qichengjiaozi:cod_boiled_dumpling": {
+            "textures": "textures/items/cod_boiled_dumpling"
+        },
+        "qichengjiaozi:salmon_boiled_dumpling": {
+            "textures": "textures/items/salmon_boiled_dumpling"
+        },
+        "qichengjiaozi:eggplant_egg_boiled_dumpling": {
+            "textures": "textures/items/eggplant_egg_boiled_dumpling"
+        },
+        "qichengjiaozi:mushroom_boiled_dumpling": {
+            "textures": "textures/items/mushroom_boiled_dumpling"
+        },
+        "qichengjiaozi:fungus_boiled_dumpling": {
+            "textures": "textures/items/fungus_boiled_dumpling"
+        },
+        "qichengjiaozi:calamari_boiled_dumpling": {
+            "textures": "textures/items/calamari_boiled_dumpling"
+        },
+        "qichengjiaozi:garlic_chive_egg_boiled_dumpling": {
+            "textures": "textures/items/garlic_chive_egg_boiled_dumpling"
+        },
+        "qichengjiaozi:dandelion_leaf_boiled_dumpling": {
+            "textures": "textures/items/dandelion_leaf_boiled_dumpling"
+        },
+        "qichengjiaozi:pufferfish_boiled_dumpling": {
+            "textures": "textures/items/pufferfish_boiled_dumpling"
+        },
+        "qichengjiaozi:rabbit_meat_boiled_dumpling": {
+            "textures": "textures/items/rabbit_meat_boiled_dumpling"
+        },
+        "qichengjiaozi:pork_carrot_wonton": {
+            "textures": "textures/items/pork_carrot_wonton"
+        },
+        "qichengjiaozi:pork_mushroom_wonton": {
+            "textures": "textures/items/pork_mushroom_wonton"
+        },
+        "qichengjiaozi:pork_cabbage_wonton": {
+            "textures": "textures/items/pork_cabbage_wonton"
+        },
+        "qichengjiaozi:dumpling_medley": {
+            "textures": "textures/items/dumpling_medley"
+        }
+    },
+    "texture_name": "atlas.items"
+}

@@ -1,0 +1,13 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:icon": "qichengjiaozi:garlic_clove"
+        },
+        "description": {
+            "category": "qichengjiaozi",
+            "identifier": "qichengjiaozi:garlic_clove",
+            "register_to_create_menu": true
+        }
+    }
+}

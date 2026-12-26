@@ -1,0 +1,29 @@
+{
+    "format_version": "1.12",
+    "minecraft:recipe_shapeless": {
+        "description": {
+            "identifier": "qichengjiaozi:eggplant_from_crate"
+        },
+        "ingredients": [
+            {
+                "count": 1,
+                "data": 0,
+                "item": "qichengjiaozi:eggplant_crate"
+            }
+        ],
+        "result": {
+            "count": 9,
+            "data": 0,
+            "item": "qichengjiaozi:eggplant"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "unlock": [
+            {
+                "data": 0,
+                "item": "qichengjiaozi:eggplant_crate"
+            }
+        ]
+    }
+}

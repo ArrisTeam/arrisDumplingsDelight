@@ -1,0 +1,8 @@
+{
+    "type": "item",
+    "identifier": "common:cabbage",
+    "items": [
+        "qichengjiaozi:chinese_cabbage",
+        "qichengjiaozi:chinese_cabbage_leaf"
+    ]
+}
